@@ -1,6 +1,6 @@
 # Dhanushka Lakruwan — Portfolio Website
 
-Terminal/developer-themed portfolio site built with vanilla HTML, CSS & JavaScript.
+Editorial-style portfolio site (light / dark) built with vanilla HTML, CSS & JavaScript.
 
 ## Tech Stack
 
@@ -9,7 +9,7 @@ Terminal/developer-themed portfolio site built with vanilla HTML, CSS & JavaScri
 - JavaScript (ES6+)
 - Swiper.js (project carousel)
 - Font Awesome 6 (icons)
-- Google Fonts (Inter + JetBrains Mono)
+- Google Fonts (Bricolage Grotesque, Instrument Sans, Instrument Serif, JetBrains Mono)
 
 ## Structure
 

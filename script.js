@@ -74,7 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initBusinessPopup();
   initScrollAnimations();
-  initCursorFollower();
+  initThemeToggle();
+  initScrollProgress();
   initSmoothScroll();
   initTrainingGallery();
   initCertificates();
@@ -297,7 +298,7 @@ function initScrollAnimations() {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
   }, { threshold: 0.1 });
-  document.querySelectorAll('.service-card, .project-card, .timeline-content, .contact-card, .cert-card').forEach(el => {
+  document.querySelectorAll('.section-header, .service-img-wrapper, .project-card, .timeline-content, .training-card, .contact-card, .cert-card').forEach(el => {
     el.classList.add('fade-in');
     observer.observe(el);
   });
@@ -335,7 +336,7 @@ function initCertificates() {
     const img = document.getElementById('certFullImg');
     img.src = cert.full;
     img.alt = `${cert.title} certificate`;
-    document.getElementById('certCaption').innerHTML = `<span class="accent">$</span> ${cert.title} <span class="cert-dot">//</span> ${cert.meta}`;
+    document.getElementById('certCaption').innerHTML = `<span class="accent">${cert.title}</span> <span class="cert-dot">—</span> ${cert.meta}`;
     document.getElementById('certCounter').textContent = `${idx + 1} / ${certs.length}`;
     lightbox.classList.add('active');
     document.body.style.overflow = 'hidden';
@@ -371,14 +372,23 @@ function initCertificates() {
   });
 }
 
-function initCursorFollower() {
-  const cursor = document.getElementById('cursorFollower');
-  document.addEventListener('mousemove', e => { cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; cursor.style.opacity = '1'; });
-  document.addEventListener('mouseleave', () => { cursor.style.opacity = '0'; });
-  document.querySelectorAll('a, button, input, textarea').forEach(el => {
-    el.addEventListener('mouseenter', () => { cursor.style.transform = 'translate(-50%, -50%) scale(1.5)'; cursor.style.borderColor = 'var(--accent)'; });
-    el.addEventListener('mouseleave', () => { cursor.style.transform = 'translate(-50%, -50%) scale(1)'; });
+function initThemeToggle() {
+  const root = document.documentElement;
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
   });
+}
+
+function initScrollProgress() {
+  const bar = document.getElementById('scrollProgress');
+  const update = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  update();
 }
 
 function initSmoothScroll() {

@@ -8,48 +8,40 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="style.css" />
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
 </head>
 <body>
   <div id="preloader">
     <div class="preloader-content">
-      <div class="preloader-terminal">
-        <div class="terminal-header">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-          <span class="terminal-title">bash — 80×24</span>
-        </div>
-        <div class="terminal-body">
-          <p><span class="prompt">$</span> <span class="cmd">loading portfolio...</span></p>
-          <p><span class="prompt">$</span> <span class="cmd">initializing</span> <span class="blink">█</span></p>
-        </div>
-      </div>
+      <span class="preloader-mark">Dhanushka<i>.</i></span>
+      <span class="preloader-bar"></span>
     </div>
   </div>
 
   <div class="noise-overlay"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
 
   <nav id="navbar">
     <div class="nav-container">
       <a href="#" class="nav-logo">
-        <span class="logo-prompt">$</span>
+        <span class="logo-mark">D</span>
         <span class="logo-text">Dhanushka</span>
       </a>
       <div class="nav-links">
-        <a href="https://ebooklanka.lk" target="_blank" class="nav-link"><span class="link-prompt">$</span> ./ebooks</a>
-        <a href="https://nas.com/aimasterlk" target="_blank" class="nav-link"><span class="link-prompt">$</span> ./academy</a>
-        <a href="#services" class="nav-link"><span class="link-prompt">$</span> ./services</a>
-        <a href="#projects" class="nav-link"><span class="link-prompt">$</span> ./projects</a>
-        <a href="#certificates" class="nav-link"><span class="link-prompt">$</span> ./certificates</a>
-        <a href="#about" class="nav-link"><span class="link-prompt">$</span> ./about</a>
-        <a href="#contact" class="nav-link"><span class="link-prompt">$</span> ./contact</a>
+        <a href="https://ebooklanka.lk" target="_blank" class="nav-link">Ebooks</a>
+        <a href="https://nas.com/aimasterlk" target="_blank" class="nav-link">Academy</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch light / dark theme"><i class="fas fa-circle-half-stroke"></i></button>
       <button class="menu-toggle" id="menuToggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
@@ -58,27 +50,34 @@
 
   <section id="hero">
     <div class="hero-container">
-      <div class="hero-left">
-        <div class="hero-tag">
-          <span class="tag-prompt">$</span>
-          <span class="tag-text">README.md</span>
-        </div>
+      <div class="hero-head">
         <p class="hero-greeting">Hi there, I'm</p>
         <h1 class="hero-name">
           <span class="name-line">Dhanushka</span>
           <span class="name-line accent">Lakruwan</span>
         </h1>
         <div class="hero-typed">
-          <span class="typed-label">$ whoami</span>
           <div class="typed-wrapper">
             <span id="typed-text"></span>
             <span class="typed-cursor">|</span>
           </div>
         </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-image-wrapper">
+          <div class="hero-arch"></div>
+          <img src="assets/dhanu.png" alt="Dhanushka Lakruwan" class="hero-image" />
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for work
+          </div>
+        </div>
+      </div>
+      <div class="hero-info">
         <p class="hero-desc"><strong>Full Stack AI Web Developer</strong> crafting innovative web experiences, cinematic AI video solutions, and digital systems. Offering <strong>AI Consultation</strong> &amp; <strong>AI Masterclass</strong> tutoring — empowering the next generation of creators through my <strong>EBooks &amp; NAS Academy</strong>.</p>
         <div class="hero-btns">
-          <a href="#projects" class="btn btn-primary"><i class="fas fa-folder-open"></i> ./projects</a>
-          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> ./contact --send</a>
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-folder-open"></i> Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact</a>
           <a href="https://wa.me/94724380542" target="_blank" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> Let's Talk</a>
           <a href="https://chat.whatsapp.com/LIKXLPWWvHdBtjFq96CZBU" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Join AI Masterclass</a>
         </div>
@@ -92,7 +91,8 @@
           <a href="https://x.com/Dhanushkal21726" target="_blank" class="social-link" title="X"><i class="fab fa-x-twitter"></i></a>
           <a href="https://www.fiverr.com/s/zWY9aeb" target="_blank" class="social-link" title="Fiverr"><i class="fas fa-dollar-sign"></i></a>
         </div>
-        <div class="hero-stats">
+      </div>
+      <div class="hero-stats">
           <div class="stat-item">
             <span class="stat-num" data-count="80">0</span><span class="stat-plus">+</span>
             <span class="stat-label">Projects</span>
@@ -108,32 +108,21 @@
             <span class="stat-label">Clients</span>
           </div>
         </div>
-      </div>
-      <div class="hero-right">
-        <div class="hero-image-wrapper">
-          <div class="hero-image-glow"></div>
-          <img src="assets/dhanu.png" alt="Dhanushka Lakruwan" class="hero-image" />
-          <div class="hero-badge">
-            <span class="badge-dot"></span>
-            Available for work
-          </div>
-        </div>
-      </div>
     </div>
   </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group"><span>Full Stack AI Web Developer</span><span>AI Consultant</span><span>AI Video Creator</span><span>System Architect</span><span>UI/UX Enthusiast</span><span>Tech Innovator</span></div>
+      <div class="marquee-group"><span>Full Stack AI Web Developer</span><span>AI Consultant</span><span>AI Video Creator</span><span>System Architect</span><span>UI/UX Enthusiast</span><span>Tech Innovator</span></div>
+    </div>
+  </div>
 
   <section id="services">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">services — zsh</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">~/services/</span>
-        </h2>
+        <span class="section-index">01</span>
+        <h2 class="section-title">Services</h2>
         <p class="section-sub">What I bring to the table</p>
       </div>
       <div class="services-grid">
@@ -150,10 +139,10 @@
       <div class="consult-card">
         <div class="consult-icon"><i class="fas fa-comments"></i></div>
         <div class="consult-body">
-          <span class="consult-label">$ ./ai-consultation</span>
+          <span class="consult-label">AI Consultation</span>
           <p class="consult-text"><strong>Full Stack AI Web Developer</strong> crafting innovative web experiences, cinematic AI video solutions, and digital systems. Offering <strong>AI Consultation</strong> &amp; <strong>AI Masterclass</strong> tutoring — empowering the next generation of creators through my <strong>EBooks &amp; NAS Academy</strong>.</p>
           <div class="consult-call">
-            <span class="consult-call-label"><span class="prompt">$</span> call --ai-consultation</span>
+            <span class="consult-call-label">Call for AI consultation</span>
             <a href="tel:+94724380542" class="consult-phone"><i class="fas fa-phone"></i> 072 438 0542</a>
             <a href="https://wa.me/94724380542?text=Hi%20Dhanushka%2C%20I%27m%20interested%20in%20an%20AI%20Consultation" target="_blank" rel="noopener" class="consult-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
           </div>
@@ -169,15 +158,8 @@
   <section id="masterclass">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">masterclass — zsh</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">AI Masterclass</span>
-        </h2>
+        <span class="section-index">02</span>
+        <h2 class="section-title">AI Masterclass</h2>
         <p class="section-sub">Join for AI Masterclass Free Sessions and Live Classes</p>
       </div>
       <div class="mc-card">
@@ -220,22 +202,15 @@
   <section id="projects">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">projects — bash</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">Projects</span>
-        </h2>
+        <span class="section-index">03</span>
+        <h2 class="section-title">Projects</h2>
         <p class="section-sub">A curated collection of my work</p>
       </div>
       <div class="project-filters">
-        <button class="filter-btn active" data-filter="all"><span class="prompt">$</span> All</button>
-        <button class="filter-btn" data-filter="saas"><span class="prompt">$</span> SaaS</button>
-        <button class="filter-btn" data-filter="websites"><span class="prompt">$</span> Websites</button>
-        <button class="filter-btn" data-filter="ai-videos"><span class="prompt">$</span> AI Videos</button>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="saas">SaaS</button>
+        <button class="filter-btn" data-filter="websites">Websites</button>
+        <button class="filter-btn" data-filter="ai-videos">AI Videos</button>
       </div>
       <div class="swiper projects-slider">
         <div class="swiper-wrapper" id="projectsGrid"></div>
@@ -250,15 +225,8 @@
   <section id="about">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">about — zsh</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">About me</span>
-        </h2>
+        <span class="section-index">04</span>
+        <h2 class="section-title">About me</h2>
         <p class="section-sub">A bit about my journey</p>
       </div>
       <div class="about-wrapper">
@@ -273,14 +241,14 @@
             and AI-generated content, I thrive on turning complex ideas into elegant, functional realities.
           </p>
           <div class="about-tags">
-            <span class="tag"><span class="prompt">$</span> Next.js Projects</span>
-            <span class="tag"><span class="prompt">$</span> React & Node.js</span>
-            <span class="tag"><span class="prompt">$</span> Python Based Projects</span>
-            <span class="tag"><span class="prompt">$</span> AI Integrations</span>
-            <span class="tag"><span class="prompt">$</span> AI/ML Models</span>
-            <span class="tag"><span class="prompt">$</span> System Design</span>
-            <span class="tag"><span class="prompt">$</span> JavaScript & PHP</span>
-            <span class="tag"><span class="prompt">$</span> Database Architecture</span>
+            <span class="tag">Next.js Projects</span>
+            <span class="tag">React & Node.js</span>
+            <span class="tag">Python Based Projects</span>
+            <span class="tag">AI Integrations</span>
+            <span class="tag">AI/ML Models</span>
+            <span class="tag">System Design</span>
+            <span class="tag">JavaScript & PHP</span>
+            <span class="tag">Database Architecture</span>
           </div>
         </div>
         <div class="about-timeline">
@@ -332,15 +300,8 @@
   <section id="training">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">training — zsh</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">AI Workshops</span>
-        </h2>
+        <span class="section-index">05</span>
+        <h2 class="section-title">AI Workshops</h2>
         <p class="section-sub">AI training sessions & workshops conducted</p>
       </div>
       <div class="training-grid">
@@ -369,15 +330,8 @@
   <section id="certificates">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">certificates — bash</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">Certificates</span>
-        </h2>
+        <span class="section-index">06</span>
+        <h2 class="section-title">Certificates</h2>
         <p class="section-sub">Verified AI credentials from Google &amp; Coursera</p>
       </div>
       <div class="cert-grid">
@@ -478,15 +432,8 @@
   <section id="contact">
     <div class="section-container">
       <div class="section-header">
-        <div class="section-terminal">
-          <span class="term-dot red"></span>
-          <span class="term-dot yellow"></span>
-          <span class="term-dot green"></span>
-          <span class="term-title">contact — bash</span>
-        </div>
-        <h2 class="section-title">
-          <span class="prompt">$</span> <span class="accent">Contact</span>
-        </h2>
+        <span class="section-index">07</span>
+        <h2 class="section-title">Contact</h2>
         <p class="section-sub">Let's build something amazing together</p>
       </div>
       <div class="contact-wrapper">
@@ -494,54 +441,50 @@
           <div class="contact-card">
             <div class="contact-icon"><i class="fas fa-envelope"></i></div>
             <div>
-              <span class="contact-label">$ EMAIL</span>
+              <span class="contact-label">EMAIL</span>
               <a href="mailto:mdlakruwan2020@gmail.com">mdlakruwan2020@gmail.com</a>
             </div>
           </div>
           <div class="contact-card">
             <div class="contact-icon"><i class="fas fa-phone"></i></div>
             <div>
-              <span class="contact-label">$ PHONE</span>
+              <span class="contact-label">PHONE</span>
               <a href="tel:+94724380542">+94 72 438 0542</a>
             </div>
           </div>
           <div class="contact-card">
             <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
             <div>
-              <span class="contact-label">$ LOCATION</span>
+              <span class="contact-label">LOCATION</span>
               <span>Warakapola, Sri Lanka</span>
             </div>
           </div>
           <div class="contact-card">
             <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
             <div>
-              <span class="contact-label">$ WHATSAPP</span>
+              <span class="contact-label">WHATSAPP</span>
               <a href="https://wa.me/94724380542" target="_blank">Chat on WhatsApp</a>
             </div>
           </div>
         </div>
         <form id="contactForm" class="contact-form">
           <div class="form-header">
-            <span class="prompt">$</span> <span class="accent">./send-message</span>
+            <span class="accent">Send a message</span>
           </div>
           <div class="form-group">
             <input type="text" id="formName" placeholder="Your name" required />
-            <span class="form-prompt">$</span>
           </div>
           <div class="form-group">
             <input type="email" id="formEmail" placeholder="Your email" required />
-            <span class="form-prompt">$</span>
           </div>
           <div class="form-group">
             <input type="text" id="formSubject" placeholder="Subject" required />
-            <span class="form-prompt">$</span>
           </div>
           <div class="form-group textarea-group">
             <textarea id="formMessage" placeholder="Message..." required></textarea>
-            <span class="form-prompt">$</span>
           </div>
           <button type="submit" class="btn btn-primary submit-btn">
-            <i class="fas fa-paper-plane"></i> ./send --message="..."
+            <i class="fas fa-paper-plane"></i> Send message
           </button>
           <div id="formStatus" class="form-status"></div>
         </form>
@@ -554,7 +497,7 @@
       <div class="footer-grid">
         <div class="footer-col footer-brand">
           <a href="#" class="footer-logo">
-            <span class="logo-prompt">$</span> dhanushka<span class="accent">/</span>portfolio
+            dhanushka<span class="accent">/</span>portfolio
           </a>
           <p class="footer-bio">Full Stack AI Web Developer crafting innovative web experiences and digital solutions from Sri Lanka.</p>
           <div class="footer-social">
@@ -569,7 +512,7 @@
           </div>
         </div>
         <div class="footer-col">
-          <h4 class="footer-heading"><span class="prompt">$</span> <span class="accent">Quick Links</span></h4>
+          <h4 class="footer-heading"><span class="accent">Quick Links</span></h4>
           <ul class="footer-links">
             <li><a href="#hero"><i class="fas fa-chevron-right"></i> Home</a></li>
             <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
@@ -581,7 +524,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4 class="footer-heading"><span class="prompt">$</span> <span class="accent">Services</span></h4>
+          <h4 class="footer-heading"><span class="accent">Services</span></h4>
           <ul class="footer-links">
             <li><a href="#services">Website Development</a></li>
             <li><a href="#services">Web System Development</a></li>
@@ -591,7 +534,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4 class="footer-heading"><span class="prompt">$</span> <span class="accent">Contact</span></h4>
+          <h4 class="footer-heading"><span class="accent">Contact</span></h4>
           <ul class="footer-contact">
             <li><i class="fas fa-envelope"></i> <a href="mailto:mdlakruwan2020@gmail.com">mdlakruwan2020@gmail.com</a></li>
             <li><i class="fas fa-phone"></i> <a href="tel:+94724380542">+94 72 438 0542</a></li>
@@ -600,6 +543,7 @@
           </ul>
         </div>
       </div>
+      <div class="footer-wordmark" aria-hidden="true">Lakruwan</div>
       <div class="footer-divider"></div>
       <div class="footer-bottom">
         <p>&copy; 2026 Dhanushka Lakruwan. All rights reserved.</p>
@@ -641,8 +585,6 @@
   <a href="https://wa.me/94724380542" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
-
-  <div class="cursor-follower" id="cursorFollower"></div>
 
   <script src="script.js"></script>
 </body>
