@@ -21,7 +21,7 @@ Editorial-style portfolio site (light / dark) built with vanilla HTML, CSS & Jav
 ├── assets/
 │   ├── certificates/   # compressed AI certificates (+ thumbnails)
 │   ├── session/        # AI workshop photos
-│   └── dhanu.png
+│   └── dhanu.webp
 └── README.md
 ```
 
@@ -43,5 +43,5 @@ Open `index.html` in any modern browser. No build tools required.
 ## Notes
 
 - **Contact form**: opens your default email client via `mailto:`.
-- **Profile image**: uses `assets/dhanu.png`.
+- **Profile image**: uses `assets/dhanu.webp`.
 - Project thumbnails load from the live site CDN — replace paths for offline use.

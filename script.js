@@ -1,5 +1,5 @@
 const PROJECTS = [
-  { title: 'StudioPro.LK', cat: 'saas', type: 'SaaS', icon: 'fa-rocket', featured: true, desc: 'Studio management SaaS — quotations, invoices, calendar & deliverables', url: 'https://studiopro.lk', img: 'assets/projects/studiopro.jpg' },
+  { title: 'StudioPro.LK', cat: 'saas', type: 'SaaS', icon: 'fa-rocket', featured: true, desc: 'Studio management SaaS — quotations, invoices, calendar & deliverables', url: 'https://studiopro.lk', img: 'assets/projects/studiopro.webp' },
   { title: 'Randika Methruwan Photography', cat: 'websites', desc: 'Photography portfolio & booking', url: 'https://randikamethruwanphotography.com/' },
   { title: 'Shan Tours', cat: 'websites', desc: 'Sri Lanka tours and travels', url: 'https://www.shantourslk.com/' },
   { title: 'Diya Closet', cat: 'websites', desc: 'E-commerce fashion store', url: 'https://diyacloset.com' },
@@ -53,15 +53,15 @@ const PROJECTS = [
 
 
 const SESSION_IMAGES = [
-  'WhatsApp Image 2026-07-28 at 20.39.35.jpeg',
-  'WhatsApp Image 2026-07-28 at 20.39.36 (1).jpeg',
-  'WhatsApp Image 2026-07-28 at 20.39.36 (2).jpeg',
-  'WhatsApp Image 2026-07-28 at 20.39.37.jpeg',
-  'WhatsApp Image 2026-07-28 at 20.39.38 (1).jpeg',
-  'WhatsApp Image 2026-07-28 at 20.39.38.jpeg',
-  'WhatsApp Image 2026-07-28 at 20.43.18 (1).jpeg',
-  'WhatsApp Image 2026-07-28 at 20.43.18.jpeg',
-  'WhatsApp Image 2026-07-28 at 20.43.19.jpeg',
+  'WhatsApp Image 2026-07-28 at 20.39.35.webp',
+  'WhatsApp Image 2026-07-28 at 20.39.36 (1).webp',
+  'WhatsApp Image 2026-07-28 at 20.39.36 (2).webp',
+  'WhatsApp Image 2026-07-28 at 20.39.37.webp',
+  'WhatsApp Image 2026-07-28 at 20.39.38 (1).webp',
+  'WhatsApp Image 2026-07-28 at 20.39.38.webp',
+  'WhatsApp Image 2026-07-28 at 20.43.18 (1).webp',
+  'WhatsApp Image 2026-07-28 at 20.43.18.webp',
+  'WhatsApp Image 2026-07-28 at 20.43.19.webp',
 ];
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -412,7 +412,7 @@ function initTrainingGallery() {
 
   gallery.innerHTML = SESSION_IMAGES.map((img, i) =>
     `<div class="gallery-thumb" onclick="openGalleryModal(${i})">
-      <img src="assets/session/${encodeURI(img)}" alt="Imbulana Session ${i + 1}" loading="lazy" />
+      <img src="assets/session/${encodeURI(img.replace('.webp', '-thumb.webp'))}" alt="Imbulana Session ${i + 1}" width="400" height="400" decoding="async" />
     </div>`
   ).join('');
 
