@@ -1030,6 +1030,8 @@ section { padding: 120px 24px; }
   .hero-desc { font-size: 15px; }
   .hero-image-wrapper { width: 86%; }
   .hero-btns .btn { flex: 1 1 auto; justify-content: center; padding-inline: 16px; }
+  .hero-social { gap: 5px; }
+  .hero-social .social-link { width: clamp(30px, 8.6vw, 36px); height: clamp(30px, 8.6vw, 36px); }
   .hero-badge { left: -8px; bottom: 20px; font-size: 12px; padding: 9px 14px; }
   .marquee-group span { font-size: 17px; }
   .filter-btn { font-size: 13px; padding: 8px 16px; }
