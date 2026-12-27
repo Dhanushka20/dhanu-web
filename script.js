@@ -1,7 +1,8 @@
 const PROJECTS = [
   { title: 'StudioPro.LK', cat: 'saas', type: 'SaaS', icon: 'fa-rocket', featured: true, desc: 'Studio management SaaS — quotations, invoices, calendar & deliverables', url: 'https://studiopro.lk', img: 'assets/projects/studiopro.webp' },
   { title: 'Randika Methruwan Photography', cat: 'websites', desc: 'Photography portfolio & booking', url: 'https://randikamethruwanphotography.com/' },
-  { title: 'Shan Tours', cat: 'websites', desc: 'Sri Lanka tours and travels', url: 'https://www.shantourslk.com/' },
+  // Hidden until the shantourslk.com domain is renewed — uncomment to restore.
+  // { title: 'Shan Tours', cat: 'websites', desc: 'Sri Lanka tours and travels', url: 'https://www.shantourslk.com/' },
   { title: 'Diya Closet', cat: 'websites', desc: 'E-commerce fashion store', url: 'https://diyacloset.com' },
   { title: 'Crysenya Events', cat: 'websites', desc: 'Event management platform', url: 'https://crysenya-events.vercel.app/' },
   { title: 'Chiran Madushanka Production', cat: 'websites', desc: 'Professional media production showcase', url: 'https://www.chiranmadushankaproduction.com/' },
@@ -298,7 +299,7 @@ function initScrollAnimations() {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
   }, { threshold: 0.1 });
-  document.querySelectorAll('.section-header, .service-img-wrapper, .project-card, .timeline-content, .training-card, .contact-card, .cert-card').forEach(el => {
+  document.querySelectorAll('.section-header, .service-card, .project-card, .timeline-content, .training-card, .contact-card, .cert-card').forEach(el => {
     el.classList.add('fade-in');
     observer.observe(el);
   });
