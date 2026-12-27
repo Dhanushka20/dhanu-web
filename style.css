@@ -200,8 +200,8 @@ a { color: inherit; }
 
 /* HERO */
 #hero {
-  min-height: 100vh;
-  min-height: 100svh;
+  min-height: calc(100vh / var(--z, 1));
+  min-height: calc(100svh / var(--z, 1));
   display: flex;
   align-items: center;
   padding: 112px 24px 56px;
@@ -898,8 +898,8 @@ section { padding: 120px 24px; }
 .gallery-lightbox { position: fixed; inset: 0; z-index: 10001; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: var(--transition); color: #f3eee3; }
 .gallery-lightbox.active { opacity: 1; visibility: visible; }
 .gallery-overlay { position: absolute; inset: 0; background: rgba(12, 11, 9, 0.95); }
-.gallery-modal { position: relative; max-width: 90vw; max-height: 90vh; display: flex; align-items: center; justify-content: center; }
-.gallery-modal img { max-width: 90vw; max-height: 80vh; object-fit: contain; border-radius: var(--radius-sm); }
+.gallery-modal { position: relative; max-width: calc(90vw / var(--z, 1)); max-height: calc(90vh / var(--z, 1)); display: flex; align-items: center; justify-content: center; }
+.gallery-modal img { max-width: calc(90vw / var(--z, 1)); max-height: calc(80vh / var(--z, 1)); object-fit: contain; border-radius: var(--radius-sm); }
 .gallery-nav {
   position: absolute;
   top: 50%;
@@ -1055,3 +1055,8 @@ section { padding: 120px 24px; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .fade-in { opacity: 1; transform: none; }
 }
+
+/* LARGE SCREENS — scale the whole design up (2K, ultrawide, 4K) */
+@media (min-width: 2200px) and (min-height: 1100px) { :root { --z: 1.4; } html { zoom: 1.4; } }
+@media (min-width: 3000px) and (min-height: 1300px) { :root { --z: 1.5; } html { zoom: 1.5; } }
+@media (min-width: 3600px) and (min-height: 1800px) { :root { --z: 2.2; } html { zoom: 2.2; } }

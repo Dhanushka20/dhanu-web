@@ -99,9 +99,8 @@ function initNavigation() {
     navbar.classList.toggle('scrolled', window.scrollY > 50);
     let current = '';
     sections.forEach(s => {
-      const top = s.offsetTop - 200;
-      const bottom = top + s.offsetHeight;
-      if (window.scrollY >= top && window.scrollY < bottom) current = s.id;
+      const r = s.getBoundingClientRect();
+      if (r.top <= 200 && r.bottom > 200) current = s.id;
     });
     links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + current));
   });
